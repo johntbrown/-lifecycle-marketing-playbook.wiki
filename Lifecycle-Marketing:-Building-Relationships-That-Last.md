@@ -1,6 +1,4 @@
-<html><head></head><body><hr>
-<h2>title: "Lifecycle Marketing: Building Relationships That Last"<br>
-date: 2025-07-15</h2>
+
 <h1>Lifecycle Marketing: Building Relationships That Last</h1>
 <p>If you ever found yourself sending another "last chance" email to your entire list and hoping for the best, this post is for you. Lifecycle marketing is not about louder megaphones. It is about timing, context, and conversations that feel human.</p>
 <h2>What Is Lifecycle Marketing?</h2>
